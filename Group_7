@@ -1,0 +1,28 @@
+print("===== PROGRAM 1: LENGTH OF A STRING =====")
+text = "hello"
+print("The length of the string is:", len(text))
+#Heloise Xylia Limbona Bsit-1O
+print("\n===== PROGRAM 2: COUNT CHARACTERS IN A STRING =====")
+text2 = "world"
+
+count = 0
+for char in text2:
+    count = count + 1
+
+print("Number of characters:", count)
+
+
+print("\n===== PROGRAM 3: REPLACE FIRST CHARACTER OCCURRENCES =====")
+text3 = "Chocolate"
+
+first_char = text3[0]
+new_string = first_char + text3[1:].replace(first_char, '$')
+
+print("Result:", new_string)
+
+
+print("\n===== PROGRAM 4: SWAP FIRST TWO CHARACTERS OF TWO STRINGS =====")
+str1 = "hello"
+str2 = "world"
+
+new_str1 = str2[:2] + str1[2:]
